@@ -1,5 +1,3 @@
-# Documenter.jl roadmap
-
 ## Document build pipeline
 
 Documenter builds the document in a step-by-step fashion,
