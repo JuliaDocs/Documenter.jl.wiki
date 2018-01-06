@@ -7,7 +7,7 @@ The pipeline currently is quite monolithic and not very flexible.
 To modularize the code more the pipeline should be broken up into well-defined
 phases:
 
-![roadmap-pipeline.svg](roadmap-pipeline.svg)
+![roadmap-pipeline.svg](https://juliadocs.github.io/Documenter.jl/static/roadmap-pipeline.svg)
 
 The various steps are:
 
@@ -70,7 +70,7 @@ It would become easier to render multiple output formats, since something
 like the following diagram becomes possible, whereas currently Documenter
 builds are strictly linear and specific to a particular output format.
 
-![roadmap-pipeline.svg](roadmap-pipeline-example.svg)
+![roadmap-pipeline-example.svg](https://juliadocs.github.io/Documenter.jl/static/roadmap-pipeline-example.svg)
 
 Some work was done in [#184](https://github.com/JuliaDocs/Documenter.jl/pull/184).
 
