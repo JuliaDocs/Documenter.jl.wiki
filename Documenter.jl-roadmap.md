@@ -75,7 +75,7 @@ builds are strictly linear and specific to a particular output format.
 Some work was done in [#184](https://github.com/JuliaDocs/Documenter.jl/pull/184).
 
 
-## Define a public, versioned API
+## Define a public versioned API
 
 Currently, strictly speaking, only the `makedocs` and `deploydocs` functions
 are part of the public, exported API that is subject to semantic versioning.
