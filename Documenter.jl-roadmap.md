@@ -75,7 +75,7 @@ builds are strictly linear and specific to a particular output format.
 Some work was done in [#184](https://github.com/JuliaDocs/Documenter.jl/pull/184).
 
 
-## Define public versioned API
+## Define a public, versioned API
 
 Currently, strictly speaking, only the `makedocs` and `deploydocs` functions
 are part of the public, exported API that is subject to semantic versioning.
@@ -89,7 +89,7 @@ modify without having to worrying about future Documenter versions breaking thin
 The public API should consist of:
 
 * User facing Julia API (`makedocs` etc)
-* Some internal APIs (e.g. so it would be possbiel to implement additional output formats in separate packages). E.g. the "Unified doctree".
+* Some internal APIs (e.g. so it would be possible to implement additional output formats in separate packages). E.g. the "Unified doctree".
 * Structure of the HTML output (so that users could maintain their own CSS and JavaScript).
 
 ## Output formats
