@@ -104,7 +104,7 @@ This is where the unified doctree comes in.
 As additional output formats, people have [talked about EPUB](https://discourse.julialang.org/t/documentation-formats-epub-mobi-pdf/7700).
 
 _Note: The LaTeX output of Documenter could not be tested on Travis because the builds
-were taking too long. Having it in a separate package might this problem._
+were taking too long. Having it in a separate package might alleviate this problem._
 
 ## New API for the user
 
