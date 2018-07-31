@@ -1,3 +1,5 @@
+Some speculation about the future of Documenter's user-facing API.
+
 ```julia
 # This would be make.jl.
 #
