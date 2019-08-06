@@ -129,6 +129,8 @@ with a MkDocs-like interface:
 $ julia docs/make.jl serve
 ```
 
+Some more speculation [in this gist](https://gist.github.com/mortenpi/31f9d38fb6c7bc5d858ac5b86c4fb039).
+
 ## Decoupling from packages
 
 While Documenter chiefly gets used to build the documentation of a particular
